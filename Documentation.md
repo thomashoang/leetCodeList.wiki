@@ -8,7 +8,7 @@ This page will be notes / step by step on creating this project.
  * node is a back end environment
  * express is a backend framework for node
  * nodemon reruns the server if there are changes to the server
- * mongoose is object data modeling (ODM) we will use it to connect to our mongoDB, create data schemas, and manage data
+ * mongoose is object data modeling (ODM) library that we will use to connect to our mongoDB, create data schemas, and manage data
 
 2.  Set up a basic server
 * Can use https://expressjs.com/en/starter/hello-world.html as a reference
